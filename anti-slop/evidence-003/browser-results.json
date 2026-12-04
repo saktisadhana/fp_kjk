@@ -1,0 +1,137 @@
+{
+  "checks": [
+    {
+      "label": "laptop selects all three sets"
+    },
+    {
+      "label": "set controls have a visible 4px keyboard focus ring"
+    },
+    {
+      "label": "paired remote selects all three sets; laptop mirrors selection"
+    },
+    {
+      "label": "operator lobby 390",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "empty name has a recoverable inline error"
+    },
+    {
+      "label": "phone lobby 320",
+      "viewport": 320,
+      "width": 320,
+      "images": []
+    },
+    {
+      "label": "phone lobby 390",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone lobby 768",
+      "viewport": 768,
+      "width": 768,
+      "images": []
+    },
+    {
+      "label": "phone critter jumps with Enter"
+    },
+    {
+      "label": "full-room error 320",
+      "viewport": 320,
+      "width": 320,
+      "images": []
+    },
+    {
+      "label": "name-only join; full-room error explains recovery"
+    },
+    {
+      "label": "read-only screen exposes no host commands"
+    },
+    {
+      "label": "laptop critter Space does not trigger host shortcut"
+    },
+    {
+      "label": "remote pause and resume update laptop and phone"
+    },
+    {
+      "label": "phone question round 1",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone round summary",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone question round 2",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone question round 3",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone question round 4",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone question round 5",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone final 390",
+      "viewport": 390,
+      "width": 390,
+      "images": []
+    },
+    {
+      "label": "phone final 320",
+      "viewport": 320,
+      "width": 320,
+      "images": []
+    },
+    {
+      "label": "phone final 768",
+      "viewport": 768,
+      "width": 768,
+      "images": []
+    },
+    {
+      "label": "laptop final 1024",
+      "viewport": 1024,
+      "width": 1024,
+      "images": []
+    },
+    {
+      "label": "laptop final 1920",
+      "viewport": 1920,
+      "width": 1920,
+      "images": []
+    },
+    {
+      "label": "reduced-motion final lanes stop animating"
+    },
+    {
+      "label": "five rounds and all 20 questions played through UI with seven Socket.IO test players"
+    },
+    {
+      "label": "no browser page errors or failed application assets"
+    }
+  ],
+  "errors": []
+}

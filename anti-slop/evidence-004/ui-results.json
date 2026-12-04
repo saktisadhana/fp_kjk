@@ -1,0 +1,24 @@
+{
+  "fixtureMode": true,
+  "records": [
+    {
+      "label": "practice controls 320x568",
+      "visibleControls": 4
+    },
+    {
+      "label": "2-bit editor 320x568",
+      "visibleControls": 5
+    },
+    {
+      "label": "3-bit editor 320x568",
+      "visibleControls": 6
+    },
+    {
+      "label": "4-bit editor 320x568",
+      "visibleControls": 7
+    }
+  ],
+  "errors": [
+    "answer controls round 1 320x568: clipped {\"tag\":\"BUTTON\",\"text\":\"C6 kS/s\",\"x\":14,\"y\":506.390625,\"right\":306,\"bottom\":594.390625,\"width\":320,\"height\":568}"
+  ]
+}

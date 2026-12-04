@@ -1,0 +1,8 @@
+node_modules/
+data/
+dist/
+*.sqlite*
+anti-slop/**/*.png
+.claude/settings.local.json
+.env
+.claude/skills/

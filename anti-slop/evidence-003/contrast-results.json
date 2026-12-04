@@ -1,0 +1,107 @@
+{
+  "method": "WCAG sRGB, .04045 threshold; token pairs only, not a complete composited-pixel audit",
+  "pairs": [
+    {
+      "foreground": "#1f1640",
+      "background": "#fff9ec",
+      "ratio": 16.048569312422686,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#fdfdfb",
+      "ratio": 16.5346330138041,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#f5c955",
+      "ratio": 10.719892287126896,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#e8a640",
+      "ratio": 7.986541529505419,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#eea08c",
+      "ratio": 8.05290528348195,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#de8570",
+      "ratio": 6.170443034219221,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#8fc9e3",
+      "ratio": 9.327388842048178,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#6eb0d0",
+      "ratio": 7.043734520293278,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#a7d18e",
+      "ratio": 9.746043408460464,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#8abd70",
+      "ratio": 7.693036498895335,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#efcd6e",
+      "ratio": 10.927983907390686,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#e0b54c",
+      "ratio": 8.72723459251538,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#b7a7e2",
+      "ratio": 7.729503436533122,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#9c8ad0",
+      "ratio": 5.580965917333098,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#f0b182",
+      "ratio": 9.074356926926166,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#e19662",
+      "ratio": 7.008829164347771,
+      "normal_text_AA": true
+    },
+    {
+      "foreground": "#1f1640",
+      "background": "#ffe1df",
+      "ratio": 13.702351154807413,
+      "normal_text_AA": true
+    }
+  ]
+}

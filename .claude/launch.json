@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "arena",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server/index.js"],
+      "env": { "DATA_DIR": "C:/Temp/claude/s/672855056487/scratchpad/arena-data" },
+      "port": 3000
+    },
+    {
+      "name": "arena-check",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server/index.js"],
+      "env": { "PORT": "3100", "HOST_IP": "127.0.0.1", "DATA_DIR": "C:/Temp/claude/s/672855056487/scratchpad/arena-check" },
+      "port": 3100
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal Arena, layar depan</title>
+  <link rel="preload" href="/fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/arena.css">
+  <link rel="stylesheet" href="/css/host.css">
+</head>
+<body data-hue="hub">
+  <div id="fit">
+    <main id="stage" aria-live="polite">
+      <div class="wall"></div>
+      <div id="bunting"></div>
+      <div class="floor" style="top:690px"></div>
+      <div class="beam sweep" style="left:60px;top:0;width:360px;height:720px;opacity:.5"></div>
+      <div class="pool sweep" style="left:90px;top:676px;width:300px;height:56px;opacity:.55"></div>
+      <div class="beam sweep b" style="left:1020px;top:0;width:360px;height:720px;opacity:.5"></div>
+      <div class="pool sweep b" style="left:1050px;top:676px;width:300px;height:56px;opacity:.55"></div>
+      <div class="beam" id="hero" style="width:360px;height:700px;top:0;opacity:0"></div>
+      <div class="pool" id="heroPool" style="width:300px;height:60px;top:712px;opacity:0"></div>
+      <div id="screen"></div>
+      <div id="seats"></div>
+      <div class="vignette"></div>
+      <div id="overlay"></div>
+    </main>
+  </div>
+  <aside id="toolbar" class="folded" hidden>
+    <button id="tbToggle" class="tb-toggle" aria-expanded="false">Kontrol host</button>
+    <div id="tbButtons"></div>
+    <p id="tbMsg" role="status"></p>
+  </aside>
+  <script src="/socket.io/socket.io.min.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/graphs.js"></script>
+  <script src="/js/host.js"></script>
+</body>
+</html>

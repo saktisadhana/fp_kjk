@@ -1,0 +1,155 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="120" height="120" fill="#F5F5F5"/>
+<g id="00 &#194;&#183; Fondasi (komponen)">
+<path d="M-1267 -246C-1267 -247.105 -1266.1 -248 -1265 -248H3652C3653.1 -248 3654 -247.105 3654 -246V8568C3654 8569.1 3653.1 8570 3652 8570H-1265C-1266.1 8570 -1267 8569.1 -1267 8568V-246Z" fill="white"/>
+<path d="M-1267 -246C-1267 -247.105 -1266.1 -248 -1265 -248H3652C3653.1 -248 3654 -247.105 3654 -246V8568C3654 8569.1 3653.1 8570 3652 8570H-1265C-1266.1 8570 -1267 8569.1 -1267 8568V-246Z" fill="black" fill-opacity="0.2"/>
+<path d="M-1265 -248V-247H3652V-248V-249H-1265V-248ZM3654 -246H3653V8568H3654H3655V-246H3654ZM3652 8570V8569H-1265V8570V8571H3652V8570ZM-1267 8568H-1266V-246H-1267H-1268V8568H-1267ZM-1265 8570V8569C-1265.55 8569 -1266 8568.55 -1266 8568H-1267H-1268C-1268 8569.66 -1266.66 8571 -1265 8571V8570ZM3654 8568H3653C3653 8568.55 3652.55 8569 3652 8569V8570V8571C3653.66 8571 3655 8569.66 3655 8568H3654ZM3652 -248V-247C3652.55 -247 3653 -246.552 3653 -246H3654H3655C3655 -247.657 3653.66 -249 3652 -249V-248ZM-1265 -248V-249C-1266.66 -249 -1268 -247.657 -1268 -246H-1267H-1266C-1266 -246.552 -1265.55 -247 -1265 -247V-248Z" fill="black" fill-opacity="0.1"/>
+<g id="Critter">
+<g id="seat=B, mood=sad">
+<g id="art">
+<g id="headset-band">
+<path id="Vector" d="M22.125 53.25V46.875C22.125 25.125 37.875 11.625 60 11.625C82.125 11.625 97.875 25.125 97.875 46.875V53.25" stroke-width="6.375" stroke-linecap="round" stroke="#1F1640"/>
+<path id="Vector_2" d="M22.125 53.25V46.875C22.125 25.125 37.875 11.625 60 11.625C82.125 11.625 97.875 25.125 97.875 46.875V53.25" stroke-width="2.625" stroke-linecap="round" stroke="#8E80C8"/>
+</g>
+<g id="feet">
+<path id="Vector_3" d="M45.3751 99C41.2501 100.875 39.0001 105.375 40.5001 107.625C42.3751 109.875 49.5001 109.125 53.6251 106.875L54.3751 100.875L45.3751 99Z" fill="#FFC565" stroke-width="1.875" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_4" d="M74.625 99C78.75 100.875 81 105.375 79.5 107.625C77.625 109.875 70.5 109.125 66.375 106.875L65.625 100.875L74.625 99Z" fill="#FFC565" stroke-width="1.875" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<g id="owl-body">
+<g id="Vector_5" filter="url(#filter0_gn_24_1480)">
+<use xlink:href="#stroke0_24_1480" fill="#F0479A"/>
+<use xlink:href="#stroke0_24_1480" fill="url(#paint0_linear_24_1480)"/>
+<path d="M25.5 42C22.5 34.125 23.625 24.375 27.375 19.875C32.25 21 39.375 25.125 43.125 28.875C53.25 24.75 66.75 24.75 76.875 28.875C80.625 25.125 87.75 21 92.625 19.875C96.375 24.375 97.5 34.125 94.5 42C99.75 50.625 100.875 63.75 98.25 76.5C94.875 94.5 82.125 104.25 60 104.25C37.875 104.25 25.125 94.5 21.75 76.5C19.125 63.75 20.25 50.625 25.5 42Z" stroke-width="1.875" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<path id="Vector_6" d="M34.875 82.5C34.875 68.25 45 61.875 60 61.875C75 61.875 85.125 68.25 85.125 82.5C85.125 94.875 76.125 101.625 60 101.625C43.875 101.625 34.875 94.875 34.875 82.5Z" fill="#FA8BBB" stroke-width="1.875" stroke="#1F1640"/>
+</g>
+<g id="eyes">
+<path id="Vector_7" d="M43.125 64.5C51.4093 64.5 58.125 57.7843 58.125 49.5C58.125 41.2157 51.4093 34.5 43.125 34.5C34.8407 34.5 28.125 41.2157 28.125 49.5C28.125 57.7843 34.8407 64.5 43.125 64.5Z" fill="#FFF5E6" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_8" d="M76.875 64.5C85.1593 64.5 91.875 57.7843 91.875 49.5C91.875 41.2157 85.1593 34.5 76.875 34.5C68.5907 34.5 61.875 41.2157 61.875 49.5C61.875 57.7843 68.5907 64.5 76.875 64.5Z" fill="#FFF5E6" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_9" d="M46.125 63.75C49.2316 63.75 51.75 60.2242 51.75 55.875C51.75 51.5258 49.2316 48 46.125 48C43.0184 48 40.5 51.5258 40.5 55.875C40.5 60.2242 43.0184 63.75 46.125 63.75Z" fill="#1F1640" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_10" d="M73.875 63.75C76.9816 63.75 79.5 60.2242 79.5 55.875C79.5 51.5258 76.9816 48 73.875 48C70.7684 48 68.25 51.5258 68.25 55.875C68.25 60.2242 70.7684 63.75 73.875 63.75Z" fill="#1F1640" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_11" d="M44.625 55.875C46.0747 55.875 47.25 54.6997 47.25 53.25C47.25 51.8003 46.0747 50.625 44.625 50.625C43.1753 50.625 42 51.8003 42 53.25C42 54.6997 43.1753 55.875 44.625 55.875Z" fill="#FFF5E6" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_12" d="M72.375 55.875C73.8247 55.875 75 54.6997 75 53.25C75 51.8003 73.8247 50.625 72.375 50.625C70.9253 50.625 69.75 51.8003 69.75 53.25C69.75 54.6997 70.9253 55.875 72.375 55.875Z" fill="#FFF5E6" stroke-width="1.875" stroke="#1F1640"/>
+</g>
+<g id="face">
+<path id="Vector_13" d="M33 69C36.1066 69 38.625 67.489 38.625 65.625C38.625 63.761 36.1066 62.25 33 62.25C29.8934 62.25 27.375 63.761 27.375 65.625C27.375 67.489 29.8934 69 33 69Z" fill="#FFB4CF" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_14" d="M87 69C90.1066 69 92.625 67.489 92.625 65.625C92.625 63.761 90.1066 62.25 87 62.25C83.8934 62.25 81.375 63.761 81.375 65.625C81.375 67.489 83.8934 69 87 69Z" fill="#FFB4CF" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_15" d="M55.125 61.125C58.375 58.625 61.625 58.625 64.875 61.125C64.125 64.625 62.5 67.125 60 68.625C57.5 67.125 55.875 64.625 55.125 61.125Z" fill="#FFC565" stroke-width="1.875" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<g id="headset-earcups">
+<path id="Vector_16" d="M25.125 47.625C25.125 45.1397 23.1103 43.125 20.625 43.125C18.1397 43.125 16.125 45.1397 16.125 47.625V58.875C16.125 61.3603 18.1397 63.375 20.625 63.375C23.1103 63.375 25.125 61.3603 25.125 58.875V47.625Z" fill="#8E80C8" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_17" d="M103.875 47.625C103.875 45.1397 101.86 43.125 99.375 43.125C96.8897 43.125 94.875 45.1397 94.875 47.625V58.875C94.875 61.3603 96.8897 63.375 99.375 63.375C101.86 63.375 103.875 61.3603 103.875 58.875V47.625Z" fill="#8E80C8" stroke-width="1.875" stroke="#1F1640"/>
+</g>
+<g id="smartphone">
+<path id="Vector_18" d="M67.125 73.5H52.875C51.011 73.5 49.5 75.011 49.5 76.875V94.5C49.5 96.364 51.011 97.875 52.875 97.875H67.125C68.989 97.875 70.5 96.364 70.5 94.5V76.875C70.5 75.011 68.989 73.5 67.125 73.5Z" fill="#1F1640" stroke-width="1.875" stroke="#1F1640"/>
+<path id="Vector_19" d="M57.375 77.25H62.625" stroke-width="1.875" stroke-linecap="round" stroke="#B5A6E2"/>
+</g>
+<g id="holding-wings">
+<g id="Vector_20" filter="url(#filter1_gn_24_1480)">
+<use xlink:href="#stroke1_24_1480" fill="#F0479A"/>
+<use xlink:href="#stroke1_24_1480" fill="url(#paint1_linear_24_1480)"/>
+<path d="M27 72.375C28.5 81.375 36.75 89.625 47.25 90C51.75 90.375 53.625 88.125 52.125 84.75C51 81.375 45.375 81.75 43.125 78.75C40.125 75.375 38.625 72.375 37.875 70.5" stroke-width="1.875" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<g id="Vector_21" filter="url(#filter2_gn_24_1480)">
+<use xlink:href="#stroke2_24_1480" fill="#F0479A"/>
+<use xlink:href="#stroke2_24_1480" fill="url(#paint2_linear_24_1480)"/>
+<path d="M93 72.375C91.5 81.375 83.25 89.625 72.75 90C68.25 90.375 66.375 88.125 67.875 84.75C69 81.375 74.625 81.75 76.875 78.75C79.875 75.375 81.375 72.375 82.125 70.5" stroke-width="1.875" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+</g>
+<g id="microphone">
+<path id="Vector_22" d="M99.375 60.375V66C99.375 70 97 72 92.25 72H77.25" stroke-width="1.875" stroke-linecap="round" stroke="#1F1640"/>
+<path id="Vector_23" d="M76.6875 68.625H72.1875C70.4271 68.625 69 70.0521 69 71.8125C69 73.5729 70.4271 75 72.1875 75H76.6875C78.4479 75 79.875 73.5729 79.875 71.8125C79.875 70.0521 78.4479 68.625 76.6875 68.625Z" fill="#8E80C8" stroke-width="1.875" stroke="#1F1640"/>
+</g>
+<g id="mood">
+<path id="Vector_24" d="M33.75 24.3L52.5 20.55" stroke-width="6.375" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_25" d="M86.25 24.3L67.5 20.55" stroke-width="6.375" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_26" d="M95.625 31.5C99 36 100.125 38.25 100.125 39.75C100.125 42.375 97.875 43.5 95.625 43.5C93.375 43.5 91.125 42.375 91.125 39.75C91.125 38.25 92.25 36 95.625 31.5Z" fill="#8FD4FF" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_gn_24_1480" x="17.9503" y="17.4375" width="84.0995" height="89.25" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter1_gn_24_1480" x="24.5624" y="68.0623" width="30.5081" height="24.4157" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter2_gn_24_1480" x="64.9296" y="68.0623" width="30.5081" height="24.4157" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_24_1480" x1="20.3876" y1="19.875" x2="104.596" y2="98.943" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<linearGradient id="paint1_linear_24_1480" x1="27" y1="70.5" x2="45.8425" y2="95.2176" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<linearGradient id="paint2_linear_24_1480" x1="67.3665" y1="70.5" x2="86.209" y2="95.2176" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<path id="stroke0_24_1480" d="M25.5 42C22.5 34.125 23.625 24.375 27.375 19.875C32.25 21 39.375 25.125 43.125 28.875C53.25 24.75 66.75 24.75 76.875 28.875C80.625 25.125 87.75 21 92.625 19.875C96.375 24.375 97.5 34.125 94.5 42C99.75 50.625 100.875 63.75 98.25 76.5C94.875 94.5 82.125 104.25 60 104.25C37.875 104.25 25.125 94.5 21.75 76.5C19.125 63.75 20.25 50.625 25.5 42Z"/>
+<path id="stroke1_24_1480" d="M27 72.375C28.5 81.375 36.75 89.625 47.25 90C51.75 90.375 53.625 88.125 52.125 84.75C51 81.375 45.375 81.75 43.125 78.75C40.125 75.375 38.625 72.375 37.875 70.5"/>
+<path id="stroke2_24_1480" d="M93 72.375C91.5 81.375 83.25 89.625 72.75 90C68.25 90.375 66.375 88.125 67.875 84.75C69 81.375 74.625 81.75 76.875 78.75C79.875 75.375 81.375 72.375 82.125 70.5"/>
+</defs>
+</svg>

@@ -1,0 +1,167 @@
+/* Signal Arena — shared look (Figma v5 · Rombak): muted sugar-paper hues, chalk doodles,
+   stage floor + spotlights, wooden whiteboards, critters with real shadows. */
+@font-face { font-family: 'Lilita'; src: url('../fonts/lilita.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'Rubik'; font-weight: 400; src: url('../fonts/rubik-400.woff2') format('woff2'); }
+@font-face { font-family: 'Rubik'; font-weight: 500; src: url('../fonts/rubik-500.woff2') format('woff2'); }
+@font-face { font-family: 'Rubik'; font-weight: 600; src: url('../fonts/rubik-600.woff2') format('woff2'); }
+@font-face { font-family: 'Rubik'; font-weight: 700; src: url('../fonts/rubik-700.woff2') format('woff2'); }
+
+:root {
+  --ink: #1f1640;
+  --cream: #fff9ec;
+  --board: #fdfdfb;
+  --wood-dark: #5c3a1e;
+  --gold1: #f5c955; --gold2: #e8a640;
+  --pink: #e0457b;
+  --good: #3fbf6e; --bad: #e5484d;
+
+  --bg1: #eea08c; --bg2: #de8570; --floor: #c86f5c;
+  --display: 'Lilita', 'Arial Rounded MT Bold', system-ui, sans-serif;
+  --body: 'Rubik', system-ui, sans-serif;
+}
+[data-hue='nyquist'] { --bg1: #8fc9e3; --bg2: #6eb0d0; --floor: #5a9bbd; }
+[data-hue='quant'] { --bg1: #a7d18e; --bg2: #8abd70; --floor: #77a85e; }
+[data-hue='encoding'] { --bg1: #efcd6e; --bg2: #e0b54c; --floor: #c99d3c; }
+[data-hue='mulaw'] { --bg1: #b7a7e2; --bg2: #9c8ad0; --floor: #8676bb; }
+[data-hue='dm'] { --bg1: #f0b182; --bg2: #e19662; --floor: #c97f50; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: var(--body); color: var(--ink); background: var(--bg2); -webkit-font-smoothing: antialiased; overflow: hidden; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.display { font-family: var(--display); font-weight: 400; letter-spacing: 0.2px; }
+[hidden] { display: none !important; }
+
+/* ---------- stage wall + floor ---------- */
+.wall { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, var(--bg1), var(--bg2)); transition: background 0.6s; }
+.wall::before { /* chalk doodles over the whole wall */
+  content: ''; position: absolute; inset: 0; background: url('../img/doodles.svg') 0 0 / 420px 340px repeat; opacity: 0.28; filter: blur(0.6px); mix-blend-mode: soft-light;
+}
+.wall::after { /* grain */
+  content: ''; position: absolute; inset: 0; opacity: 0.22; mix-blend-mode: multiply; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .4 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.bunting { position: absolute; left: 0; right: 0; top: 0; z-index: 1; opacity: 0.3; display: flex; justify-content: space-between; padding: 0 10px; }
+.bunting i { width: 22px; height: 20px; background: var(--cream); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.floor { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--floor) 88%, white) 0%, var(--floor) 30%, color-mix(in srgb, var(--floor) 70%, var(--ink)) 100%); }
+.floor::before { /* chalk horizon line: one wavy stroke, roughened inside its own tile so the edge is beaded like chalk */
+  content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 16px; opacity: 0.85;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='16'%3E%3Cfilter id='r' x='-2%25' y='-60%25' width='104%25' height='220%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='2'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='4' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3Cpath d='M0 8 C40 6 70 10 120 8 S200 6 240 8 S330 10 360 8 S440 6 480 8' fill='none' stroke='%231f1640' stroke-width='4.5' stroke-linecap='round' filter='url(%23r)'/%3E%3C/svg%3E") 0 0 / 480px 16px repeat-x;
+}
+.beam { position: absolute; z-index: 2; pointer-events: none; mix-blend-mode: screen; filter: blur(10px);
+  background: linear-gradient(180deg, rgba(255, 244, 214, 0.15), rgba(255, 244, 214, 0.5));
+  clip-path: polygon(39% 0, 61% 0, 100% 100%, 0 100%); transition: left 0.6s ease, opacity 0.4s; }
+.pool { position: absolute; z-index: 2; pointer-events: none; mix-blend-mode: screen; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 244, 214, 0.8), rgba(255, 244, 214, 0)); transition: left 0.6s ease; }
+/* Side spotlights sweep slowly; each pool slides the 50px the beam's foot travels (720px x tan 4deg). */
+.beam.sweep { transform-origin: 50% 0; animation: sweepBeam 7s ease-in-out infinite alternate; }
+.pool.sweep { animation: sweepPool 7s ease-in-out infinite alternate; }
+.sweep.b { animation-duration: 9s; animation-direction: alternate-reverse; }
+@keyframes sweepBeam { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+@keyframes sweepPool { from { transform: translateX(50px); } to { transform: translateX(-50px); } }
+.vignette { position: absolute; inset: 0; z-index: 3; pointer-events: none; background: radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(31, 22, 64, 0.28)); }
+
+/* ---------- wooden whiteboard ---------- */
+.wood {
+  position: relative; padding: 16px; border: 3px solid var(--wood-dark); border-radius: 8px;
+  background:
+    repeating-linear-gradient(92deg, rgba(92, 58, 30, 0.16) 0 2px, transparent 2px 9px, rgba(255, 220, 170, 0.12) 9px 10px, transparent 10px 17px),
+    linear-gradient(180deg, #c98e55, #a9693a 30%, #c68a50 55%, #9e6034 80%, #bf8149);
+  box-shadow: 0 6px 0 rgba(31, 22, 64, 0.28), 0 18px 30px rgba(31, 22, 64, 0.18);
+}
+.wood::before { /* four nails */
+  content: ''; position: absolute; inset: 4px; pointer-events: none;
+  --nail: #e9d6b8 0 1.2px, #4a2e17 1.6px 3px, transparent 3.4px;
+  background:
+    radial-gradient(circle at 4px 4px, var(--nail)), radial-gradient(circle at calc(100% - 4px) 4px, var(--nail)),
+    radial-gradient(circle at 4px calc(100% - 4px), var(--nail)), radial-gradient(circle at calc(100% - 4px) calc(100% - 4px), var(--nail));
+}
+.wood > .board { position: relative; height: 100%; background: var(--board); border: 2px solid var(--wood-dark); border-radius: 4px; box-shadow: inset 0 3px 8px rgba(92, 58, 30, 0.28); }
+.wood.gold > .board { background: linear-gradient(180deg, var(--gold1), var(--gold2)); }
+.wood.dim { filter: saturate(0.35) brightness(1.08); opacity: 0.55; }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 8px 22px;
+  font-family: var(--display); font-size: 22px; color: var(--ink); border: 3px solid; border-radius: 12px; transition: transform 0.08s;
+  --fill: linear-gradient(180deg, var(--gold1), var(--gold2)); --lift: 0 4px 0 var(--ink);
+}
+.btn:hover { transform: translateY(-1px); --lift: 0 5px 0 var(--ink); }
+.btn:active { transform: translateY(3px); --lift: 0 1px 0 var(--ink); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; --lift: none; }
+button:disabled { cursor: not-allowed; }
+.btn.cream { --fill: var(--cream); }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 4px solid var(--cream); outline-offset: 4px; box-shadow: 0 0 0 7px var(--ink); }
+::selection { background: var(--ink); color: var(--cream); }
+input { caret-color: var(--ink); }
+html { scrollbar-color: var(--ink) var(--bg1); }
+
+/* ---------- critters ---------- */
+.critter { position: relative; display: inline-block; }
+.critter img { display: block; width: 100%; height: auto; position: relative; z-index: 1; user-select: none; -webkit-user-drag: none; }
+.critter::after { /* shadow under the feet: nobody floats */
+  content: ''; position: absolute; left: 22%; right: 22%; bottom: 6%; height: 9%; border-radius: 50%;
+  background: rgba(31, 22, 64, 0.32); filter: blur(3px);
+}
+.sticker { font-family: var(--display); color: var(--c, var(--cream)); paint-order: stroke fill; -webkit-text-stroke: 5px var(--ink); line-height: 1; }
+
+/* ---------- speech bubble (Prof. Hertz) ---------- */
+.bubble { position: relative; border: 3px solid; border-radius: 16px; padding: 12px 16px; font-weight: 600; line-height: 1.3; --lift: 0 4px 0 rgba(31, 22, 64, 0.25); }
+.bubble::after { content: ''; position: absolute; width: 16px; height: 16px; background: var(--cream); border: 3px solid var(--ink); border-top: 0; border-left: 0; filter: url(#chalk); }
+.bubble.tail-right::after { right: -10px; top: 22px; transform: rotate(-45deg); }
+.bubble.tail-left::after { left: -10px; top: 50%; margin-top: -8px; transform: rotate(135deg); }
+.bubble.tail-down::after { left: 40px; bottom: -10px; transform: rotate(45deg); }
+.bubble.tail-down.near-right::after { left: auto; right: 96px; }
+
+/* Sets are session content, not difficulty choices for individual players. */
+.set-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.set-buttons .btn { flex: 1; min-width: 88px; }
+.set-buttons .btn[aria-pressed='true'] { --fill: var(--gold1); --lift: none; transform: translateY(3px); }
+.pause-note { font-weight: 700; }
+button.critter { padding: 0; border: 0; border-radius: 12px; background: transparent; line-height: 0; }
+button.critter:active img { transform: translateY(-4px); }
+button.critter.jump img { animation: critterJump 0.6s ease-out; }
+@keyframes critterJump { 35% { transform: translateY(-40px) rotate(-6deg); } 75% { transform: scale(1.08, 0.92); } }
+
+/* ---------- timer ring ---------- */
+.timer { position: relative; width: 64px; height: 64px; flex: none; }
+.timer svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.timer b { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-size: 30px; font-weight: 400; }
+.timer.hot b { color: var(--bad); }
+.timer::before { content: ''; position: absolute; left: 50%; top: -11px; width: 16px; height: 13px; margin-left: -8px; background: var(--ink); border-radius: 50%; filter: url(#chalk); }
+.timer::after { content: ''; position: absolute; left: 50%; top: -3px; width: 7px; height: 7px; margin-left: -3.5px; background: var(--ink); }
+
+/* ---------- graph text ---------- */
+.g-axis { font: 600 15px var(--body); fill: var(--ink); }
+.g-note { font: 600 17px var(--body); fill: var(--ink); }
+.g-fact { font: 40px var(--display); fill: var(--pink); }
+
+/* ---------- chalk (Figma v5) ----------
+   Ink outlines are drawn as rough chalk and fills carry pastel grain. The element keeps its border width for layout
+   but paints nothing; its ::before paints border, fill and lift through #chalk, so the label text stays crisp.
+   Components set --fill, --lift and --bw instead of background, box-shadow and border-width. */
+:root {
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .09 0 0 0 0 .25 .7 0 0 0 -.3'/%3E%3C/filter%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .93 0 .8 0 0 -.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23d)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23l)'/%3E%3C/svg%3E") 0 0 / 160px 160px;
+}
+.btn, .bubble, .pblock, .lane .track, .lane .fill, .chalk-box { isolation: isolate; background: none; border-color: transparent; box-shadow: none; }
+.btn::before, .bubble::before, .pblock::before, .lane .track::before, .lane .fill::before, .chalk-box::before {
+  content: ''; position: absolute; inset: calc(-1 * var(--bw, 3px)); z-index: -1; pointer-events: none;
+  border: var(--bw, 3px) solid var(--ink); border-radius: inherit; background: var(--grain), var(--fill, var(--cream)); box-shadow: var(--lift, none);
+  filter: url(#chalk);
+}
+.btn { position: relative; }
+.timer svg { filter: url(#chalk); }
+/* Big numbers and score stickers: thicker ink, rough edge. */
+.chalk-text { filter: url(#chalk); -webkit-text-stroke-width: 8px; }
+
+/* Exported Figma Sunburst; one hero moment per screen. */
+.rays { background: url('../img/sunburst.svg') center / contain no-repeat; will-change: transform; }
+@media (prefers-reduced-motion: reduce) { button.critter.jump img { animation: none; } }
+
+/* ---------- motion ---------- */
+.pop { animation: pop 0.45s cubic-bezier(0.2, 1.6, 0.4, 1) both; }
+@keyframes pop { from { transform: scale(0.2) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.rise { animation: rise 0.5s ease both; }
+@keyframes rise { from { transform: translateY(18px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .pop, .rise, .sweep { animation: none; } .beam, .pool { transition: none; } }

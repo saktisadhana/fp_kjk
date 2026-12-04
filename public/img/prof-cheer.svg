@@ -1,0 +1,183 @@
+<svg width="156" height="184" viewBox="-21.0 -7.0 156 184" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><style>
+@keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.97)}}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1,1)}12%{transform:translateY(0) scale(1.07,.92)}42%{transform:translateY(-10px) scale(.96,1.05)}72%{transform:translateY(0) scale(1.05,.95)}}
+@keyframes droop{0%,100%{transform:translateY(0) scale(1,1)}50%{transform:translateY(2px) scale(1.01,.97)}}
+@keyframes ponder{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes wiggle{0%,55%,100%{transform:rotate(0)}66%{transform:rotate(-9deg)}78%{transform:rotate(7deg)}90%{transform:rotate(-3deg)}}
+@keyframes wave{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes tap{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(-4deg) translateY(-1.5px)}}
+@keyframes float{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(-4px);opacity:.7}}
+@keyframes glow{50%{opacity:.4}}
+@keyframes pump{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-3deg)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-2px)}40%,80%{transform:translateX(2px)}}
+@keyframes scratch{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes point{0%,100%{transform:rotate(0)}40%{transform:rotate(-10deg)}60%{transform:rotate(-6deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}#art{transform-box:fill-box;transform-origin:50% 100%}#art{animation:hop .9s ease-in-out infinite}[id$="-cap"]{transform-box:fill-box;transform-origin:50% 100%}[id$="-cap"]{animation:wiggle 3.8s ease-in-out infinite}#cheering-arms{transform-box:fill-box;transform-origin:50% 100%}#cheering-arms{animation:pump .55s ease-in-out infinite}</style>
+<g id="00 &#194;&#183; Fondasi (komponen)">
+<g id="Host">
+<g id="pose=cheer">
+<g id="art">
+<g id="professor-cheering">
+<g id="cheering-legs">
+<path id="Vector" d="M46.9999 144.625L42.4999 165.625M66.9999 144.625L71.4999 165.625" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_2" d="M42.4999 164.625C36.9999 162.625 31.9999 167.125 32.4999 171.625H48.9999V167.125C47.9999 165.125 45.8332 164.292 42.4999 164.625Z" fill="#1F1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_3" d="M71.4999 164.625C76.9999 162.625 81.9999 167.125 81.4999 171.625H64.9999V167.125C65.9999 165.125 68.1665 164.292 71.4999 164.625Z" fill="#1F1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<g id="cheering-arms">
+<path id="Vector_4" d="M36 103.625C21.3333 89.625 13.5 66.9583 12.5 35.625M78 103.625C92.6667 89.625 100.5 66.9583 101.5 35.625" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<g id="Vector_5">
+<use xlink:href="#stroke0_24_1480" fill="#FF6A5C"/>
+<use xlink:href="#stroke0_24_1480" fill="url(#paint0_linear_24_1480)"/>
+<path d="M9 36.625C6 35.2916 4.33333 33.125 4 30.125L2.5 23.625C2.5 21.625 3.33333 20.7916 5 21.125L8 27.125L6.5 16.125C6.5 14.125 7.33333 13.2916 9 13.625L11.5 24.625L12.5 14.125C12.8333 12.125 13.8333 11.7916 15.5 13.125V25.125L18.5 17.625C19.5 15.9583 20.6667 15.9583 22 17.625L19 29.625C22.6667 27.2916 24.8333 27.2916 25.5 29.625C25.5 30.9583 23.5 32.7916 19.5 35.125C16.1667 38.125 12.6667 38.625 9 36.625Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<g id="Vector_6">
+<use xlink:href="#stroke1_24_1480" fill="#FF6A5C"/>
+<use xlink:href="#stroke1_24_1480" fill="url(#paint1_linear_24_1480)"/>
+<path d="M105 36.625C108 35.2916 109.667 33.125 110 30.125L111.5 23.625C111.5 21.625 110.667 20.7916 109 21.125L106 27.125L107.5 16.125C107.5 14.125 106.667 13.2916 105 13.625L102.5 24.625L101.5 14.125C101.167 12.125 100.167 11.7916 98.5 13.125V25.125L95.5 17.625C94.5 15.9583 93.3333 15.9583 92 17.625L95 29.625C91.3333 27.2916 89.1667 27.2916 88.5 29.625C88.5 30.9583 90.5 32.7916 94.5 35.125C97.8333 38.125 101.333 38.625 105 36.625Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+</g>
+<g id="cheering-body">
+<g id="Vector_7">
+<use xlink:href="#stroke2_24_1480" fill="#FF6A5C"/>
+<use xlink:href="#stroke2_24_1480" fill="url(#paint2_linear_24_1480)"/>
+<path d="M34.5 11.125C34.5 -0.375 49.5 -0.375 49.5 11.125V45.125C49.5 50.4583 52 53.125 57 53.125C62 53.125 64.5 50.4583 64.5 45.125V11.125C64.5 -0.375 79.5 -0.375 79.5 11.125V126.125C79.5 141.125 72 148.625 57 148.625C42 148.625 34.5 141.125 34.5 126.125V11.125Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+</g>
+<g id="cheering-cap">
+<path id="Vector_8" d="M47.5 34.625V42.125C53.8333 45.7917 60.1667 45.7917 66.5 42.125V34.625H47.5Z" fill="#151320" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_9" d="M40 32.125L57 26.125L74 32.125L57 38.125L40 32.125Z" fill="#151320" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_10" d="M57 32.125L71 36.125V47.125" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_11" d="M71 45.625L68.5 51.125H73.5L71 45.625Z" fill="#F6CE66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<g id="cheering-face">
+<path id="Vector_12" d="M46 82.625C50.9706 82.625 55 78.5956 55 73.625C55 68.6544 50.9706 64.625 46 64.625C41.0294 64.625 37 68.6544 37 73.625C37 78.5956 41.0294 82.625 46 82.625Z" fill="#77DD9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_13" d="M68 82.625C72.9706 82.625 77 78.5956 77 73.625C77 68.6544 72.9706 64.625 68 64.625C63.0294 64.625 59 68.6544 59 73.625C59 78.5956 63.0294 82.625 68 82.625Z" fill="#77DD9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_14" d="M55 73.125C56.3333 71.7917 57.6667 71.7917 59 73.125M37 71.625L34.5 70.125M77 71.625L79.5 70.125" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_15" d="M40 73.625H42C43.3333 69.2917 44.6667 69.2917 46 73.625C47.3333 77.9583 48.6667 77.9583 50 73.625H52M62 73.625H64C65.3333 69.2917 66.6667 69.2917 68 73.625C69.3333 77.9583 70.6667 77.9583 72 73.625H74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_16" d="M57 87.1251C53 82.6251 51 90.1251 45 87.6251C47.6667 92.6251 51.6667 93.4584 57 90.1251C62.3333 93.4584 66.3333 92.6251 69 87.6251C63 90.1251 61 82.6251 57 87.1251Z" fill="#1F1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_17" d="M47 98.125C53.6667 95.7917 60.3333 95.7917 67 98.125L66 108.625C65 115.625 62 119.125 57 119.125C52 119.125 49 115.625 48 108.625L47 98.125Z" fill="#1F1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<path id="Vector_18" d="M47 98.125C53.6667 95.7917 60.3333 95.7917 67 98.125L66 103.125H48L47 98.125Z" fill="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+<g id="Vector_19">
+<use xlink:href="#stroke3_24_1480" fill="#FF6A5C"/>
+<use xlink:href="#stroke3_24_1480" fill="url(#paint3_linear_24_1480)"/>
+<path d="M50 114.125C54.6667 109.458 59.3333 109.458 64 114.125C59.3333 120.458 54.6667 120.458 50 114.125Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+<path id="Vector_20" d="M40.5 59.625C43.8333 56.625 47.1667 55.9584 50.5 57.625M63.5 57.625C66.8333 55.9584 70.1667 56.625 73.5 59.625" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1640"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_gn_24_1480" x="0" y="9.82483" width="28" height="30.5002" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter1_gn_24_1480" x="86" y="9.82483" width="28" height="30.5002" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter2_gn_24_1480" x="32" y="0" width="50" height="151.125" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter3_gn_24_1480" x="47.5" y="108.125" width="19" height="13.25" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.20000000298023224 0.20000000298023224" numOctaves="3" seed="0" />
+<feDisplacementMap in="shape" scale="3" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_24_1480">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="0" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_texture_24_1480" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(31, 22, 64, 0.12)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_24_1480">
+<feMergeNode in="effect1_texture_24_1480" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_24_1480" x1="2.5" y1="12.325" x2="27.8649" y2="35.2031" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<linearGradient id="paint1_linear_24_1480" x1="88.5" y1="12.325" x2="113.865" y2="35.2031" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<linearGradient id="paint2_linear_24_1480" x1="34.5" y1="2.5" x2="116.704" y2="27.8152" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<linearGradient id="paint3_linear_24_1480" x1="50" y1="110.625" x2="57.217" y2="122.872" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3"/>
+<stop offset="0.45" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#1F1640" stop-opacity="0.22"/>
+</linearGradient>
+<path id="stroke0_24_1480" d="M9 36.625C6 35.2916 4.33333 33.125 4 30.125L2.5 23.625C2.5 21.625 3.33333 20.7916 5 21.125L8 27.125L6.5 16.125C6.5 14.125 7.33333 13.2916 9 13.625L11.5 24.625L12.5 14.125C12.8333 12.125 13.8333 11.7916 15.5 13.125V25.125L18.5 17.625C19.5 15.9583 20.6667 15.9583 22 17.625L19 29.625C22.6667 27.2916 24.8333 27.2916 25.5 29.625C25.5 30.9583 23.5 32.7916 19.5 35.125C16.1667 38.125 12.6667 38.625 9 36.625Z"/>
+<path id="stroke1_24_1480" d="M105 36.625C108 35.2916 109.667 33.125 110 30.125L111.5 23.625C111.5 21.625 110.667 20.7916 109 21.125L106 27.125L107.5 16.125C107.5 14.125 106.667 13.2916 105 13.625L102.5 24.625L101.5 14.125C101.167 12.125 100.167 11.7916 98.5 13.125V25.125L95.5 17.625C94.5 15.9583 93.3333 15.9583 92 17.625L95 29.625C91.3333 27.2916 89.1667 27.2916 88.5 29.625C88.5 30.9583 90.5 32.7916 94.5 35.125C97.8333 38.125 101.333 38.625 105 36.625Z"/>
+<path id="stroke2_24_1480" d="M34.5 11.125C34.5 -0.375 49.5 -0.375 49.5 11.125V45.125C49.5 50.4583 52 53.125 57 53.125C62 53.125 64.5 50.4583 64.5 45.125V11.125C64.5 -0.375 79.5 -0.375 79.5 11.125V126.125C79.5 141.125 72 148.625 57 148.625C42 148.625 34.5 141.125 34.5 126.125V11.125Z"/>
+<path id="stroke3_24_1480" d="M50 114.125C54.6667 109.458 59.3333 109.458 64 114.125C59.3333 120.458 54.6667 120.458 50 114.125Z"/>
+</defs>
+</svg>
