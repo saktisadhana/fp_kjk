@@ -10,7 +10,8 @@
     "test:browser": "node test/browser-ui.js",
     "test:ui": "node test/ui-regression.js",
     "test:connection": "node test/connection.js",
-    "art": "node tools/animate-svg.js"
+    "art": "node tools/animate-svg.js",
+    "test:deploy": "node test/deploy.js"
   },
   "keywords": [],
   "author": "",

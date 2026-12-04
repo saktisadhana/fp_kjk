@@ -242,9 +242,12 @@ async function main() {
   const intruder = await ready(connect());
   await assert.rejects(emit(intruder.socket, 'host.command', { action: 'end', expectedRevision: host.view.revision }, 150), /No ack/);
   intruder.socket.close(); assert.equal(host.view.phase, 'podium');
-  const linkPromise = once(host.socket, 'operator.link');
+  // Pairing is closed until an operator opens the "Remote HP" panel.
   const laptop = connect({ role: 'host' });
-  const link = await linkPromise;
+  let link = null;
+  host.socket.on('operator.link', (l) => { if (l.url) link = l; });
+  host.socket.emit('operator.pairing', { open: true });
+  await until(() => link, 'pairing link');
   const pair = decodeURIComponent(new URL(link.url).hash.slice(3));
   const remote1 = connect({ role: 'remote', pair });
   const { token } = await once(remote1.socket, 'operator.token');
